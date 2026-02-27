@@ -31,4 +31,9 @@ router.delete('/:id', async (req, res) => {
     res.json({ message: "Deleted Successfully" });
 });
 
+router.get('/checking', async (req, res) => {
+    res.json({
+        message: "Backend Updated 🔥"
+    })
+})
 module.exports = router;
